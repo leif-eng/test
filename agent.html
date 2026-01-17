@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marilyn Club AI - Secure Tunnel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&display=swap" rel="stylesheet">
+    <style>
+        body { background: #000; color: white; font-family: 'Outfit', sans-serif; text-align: center; margin: 0; padding: 0; overflow: hidden; }
+        
+        .header { padding-top: 50px; margin-bottom: 30px; }
+        .log-box { margin: 20px auto; width: 80%; max-width: 400px; background: #111; padding: 15px; border: 1px solid #333; color: #00ff9d; font-family: monospace; font-size: 12px; text-align: left; }
+
+        /* This is the secure tunnel to Vapi */
+        #vapi-frame {
+            width: 100%;
+            height: 500px;
+            border: none;
+            background: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 style="color: #d900ff; margin: 0;">Marilyn Voice Link</h1>
+        <p style="color: #666; font-size: 0.9rem;">Direct Secure Connection</p>
+    </div>
+
+    <div class="log-box" id="logs">
+        > Status: Establishing Secure Tunnel...
+    </div>
+
+    <iframe 
+        id="vapi-frame"
+        src="https://vapi.ai/embed?assistantId=c8c0fb6b-77ae-4631-abc8-e7c1d9a65c48&apiKey=a4339e60-babd-4ced-a6ad-3983b166a147"
+        allow="microphone"
+    ></iframe>
+
+    <script>
+        // Simple log to show the frame is active
+        window.onload = function() {
+            document.getElementById('logs').innerHTML = "> Status: Tunnel Active. Use the interface below.";
+        };
+    </script>
+</body>
+</html>
